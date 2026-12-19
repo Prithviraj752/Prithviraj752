@@ -1,7 +1,7 @@
 name: Update profile-alive.svg
 on:
   schedule:
-    - cron: "30 18 * * *"
+    - cron: "0 * * * *"   # every hour
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,6 +15,7 @@ jobs:
           python-version: "3.12"
       - name: Generate SVG
         env:
+          GH_PAT: ${{ secrets.GH_PAT }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python gen.py --user Prithviraj752
       - name: Commit if changed
