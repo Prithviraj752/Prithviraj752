@@ -24,18 +24,18 @@
 <text x="54" y="318" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#2ee6a8">~/featured-work</text>
 <text x="846" y="318" font-size="12" fill="#8a94c0" text-anchor="end">things I built and use every day</text>
 <rect x="30" y="347" width="412" height="108" rx="14" fill="url(#panel)" stroke="#ffffff1c"/>
-<circle cx="388" cy="355" r="46" fill="#b07219" fill-opacity=".10"/>
-<text x="52" y="381" font-size="18" font-weight="700" fill="#e8ecff">github-intellij-stuff</text>
+<circle cx="388" cy="355" r="46" fill="#3572A5" fill-opacity=".10"/>
+<text x="52" y="381" font-size="18" font-weight="700" fill="#e8ecff">Prithviraj752</text>
 <text x="52" y="405" font-size="12" fill="#aab3e0">No description yet.</text>
-<circle cx="56" cy="437" r="5" fill="#b07219"/>
-<text x="68" y="441" font-size="12" fill="#dfe4ff">Java</text>
+<circle cx="56" cy="437" r="5" fill="#3572A5"/>
+<text x="68" y="441" font-size="12" fill="#dfe4ff">Python</text>
 <text x="420" y="441" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#2ee6a8" text-anchor="end">star 0</text>
 <rect x="458" y="347" width="412" height="108" rx="14" fill="url(#panel)" stroke="#ffffff1c"/>
-<circle cx="816" cy="355" r="46" fill="#3572A5" fill-opacity=".10"/>
-<text x="480" y="381" font-size="18" font-weight="700" fill="#e8ecff">Prithviraj752</text>
+<circle cx="816" cy="355" r="46" fill="#b07219" fill-opacity=".10"/>
+<text x="480" y="381" font-size="18" font-weight="700" fill="#e8ecff">github-intellij-stuff</text>
 <text x="480" y="405" font-size="12" fill="#aab3e0">No description yet.</text>
-<circle cx="484" cy="437" r="5" fill="#3572A5"/>
-<text x="496" y="441" font-size="12" fill="#dfe4ff">Python</text>
+<circle cx="484" cy="437" r="5" fill="#b07219"/>
+<text x="496" y="441" font-size="12" fill="#dfe4ff">Java</text>
 <text x="848" y="441" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#2ee6a8" text-anchor="end">star 0</text>
 <rect x="30" y="469" width="412" height="108" rx="14" fill="url(#panel)" stroke="#ffffff1c"/>
 <circle cx="388" cy="477" r="46" fill="#555555" fill-opacity=".10"/>
@@ -562,19 +562,19 @@
 <text x="740" y="927" font-size="22" font-weight="800" fill="#2ee6a8">9</text>
 <text x="842" y="935" font-size="8" fill="#6c76a3" text-anchor="end">days in a row</text>
 <text x="600" y="955" font-size="11" font-weight="700" fill="#dfe4ff">Top languages</text>
-<circle cx="630" cy="995" r="30" fill="none" stroke="#3572A5" stroke-width="12" stroke-dasharray="97.10 91.39" stroke-dashoffset="-0.00" transform="rotate(-90 630 995)"/>
-<circle cx="630" cy="995" r="30" fill="none" stroke="#b07219" stroke-width="12" stroke-dasharray="59.58 128.92" stroke-dashoffset="-97.10" transform="rotate(-90 630 995)"/>
-<circle cx="630" cy="995" r="30" fill="none" stroke="#555555" stroke-width="12" stroke-dasharray="31.82 156.68" stroke-dashoffset="-156.68" transform="rotate(-90 630 995)"/>
+<circle cx="630" cy="995" r="30" fill="none" stroke="#3572A5" stroke-width="12" stroke-dasharray="95.84 92.65" stroke-dashoffset="-0.00" transform="rotate(-90 630 995)"/>
+<circle cx="630" cy="995" r="30" fill="none" stroke="#b07219" stroke-width="12" stroke-dasharray="61.25 127.25" stroke-dashoffset="-95.84" transform="rotate(-90 630 995)"/>
+<circle cx="630" cy="995" r="30" fill="none" stroke="#555555" stroke-width="12" stroke-dasharray="31.40 157.09" stroke-dashoffset="-157.09" transform="rotate(-90 630 995)"/>
 <text x="630" y="1000" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">3</text>
 <circle cx="684" cy="972" r="3.5" fill="#3572A5"/>
 <text x="694" y="975" font-size="10.5" fill="#dfe4ff">Python</text>
-<text x="850" y="975" font-size="10.5" fill="#8a94c0" text-anchor="end">51.5%</text>
+<text x="850" y="975" font-size="10.5" fill="#8a94c0" text-anchor="end">50.8%</text>
 <circle cx="684" cy="987" r="3.5" fill="#b07219"/>
 <text x="694" y="990" font-size="10.5" fill="#dfe4ff">Java</text>
-<text x="850" y="990" font-size="10.5" fill="#8a94c0" text-anchor="end">31.6%</text>
+<text x="850" y="990" font-size="10.5" fill="#8a94c0" text-anchor="end">32.5%</text>
 <circle cx="684" cy="1002" r="3.5" fill="#555555"/>
 <text x="694" y="1005" font-size="10.5" fill="#dfe4ff">C</text>
-<text x="850" y="1005" font-size="10.5" fill="#8a94c0" text-anchor="end">16.9%</text>
+<text x="850" y="1005" font-size="10.5" fill="#8a94c0" text-anchor="end">16.7%</text>
 <text x="54" y="1044" font-size="9.5" fill="#6c76a3">taller = more contributions  |  updated 2026-12-27</text>
 <rect x="30" y="1072" width="840" height="215" rx="16" fill="#0a0d1f" stroke="#ffffff26"/>
 <rect x="30" y="1072" width="840" height="34" rx="16" fill="#151a38"/>
